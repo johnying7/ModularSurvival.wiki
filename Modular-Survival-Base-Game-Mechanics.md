@@ -1,0 +1,1 @@
+This is the page home page where our documentation of the game idea mechanics will be written.
